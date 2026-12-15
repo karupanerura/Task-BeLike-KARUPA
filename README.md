@@ -1,3 +1,4 @@
+[![Actions Status](https://github.com/karupanerura/Task-BeLike-KARUPA/actions/workflows/test.yml/badge.svg)](https://github.com/karupanerura/Task-BeLike-KARUPA/actions)
 # NAME
 
 Task::BeLike::KARUPA - It's new $module
